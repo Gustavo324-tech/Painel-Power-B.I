@@ -1,3 +1,3 @@
 # Painel-Power-B.I
 
-[!Tela(foto.png)]
+[![Tela](foto.png)]
